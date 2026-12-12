@@ -1,6 +1,4 @@
-type status = "loading" | "success" | "error";
-
-function logStatus(status: status): void {
+function logStatus(status: "loading" | "success" | "error"): void {
   if (status === "loading") {
     console.log("Loading...");
   } else if (status === "success") {
